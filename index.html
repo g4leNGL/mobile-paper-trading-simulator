@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paper64</title>
+<meta name="claude:search" content="Paper64 is a phone trading simulator. You start with $64,000 of paper money and buy or sell popular stocks and crypto, tap terms to learn what they mean, and keep a trade journal. It has liquid metal, galaxy, night sky, aurora and ocean backgrounds behind adjustable glass panels.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Paper64">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-512.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-tone="light">
+<canvas id="scene" aria-hidden="true"></canvas>
+<header>
+  <h1>Paper<em>64</em></h1>
+  <button id="status" class="pill" data-term="status"></button>
+  <button id="open-settings" class="round" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="3"/><circle cx="8" cy="16" r="3"/></svg></button>
+</header>
+<main id="main"></main>
+<nav class="glass" aria-label="Sections">
+  <button data-tab="home">Home</button><button data-tab="trade">Trade</button><button data-tab="journal">Journal</button>
+</nav>
+<dialog id="sheet" class="panel" aria-labelledby="sheet-title"></dialog>
+<dialog id="settings" class="panel" aria-labelledby="settings-title"></dialog>
+<dialog id="explain" class="panel" aria-labelledby="explain-title"></dialog>
+<div id="toast" role="status"></div>
+<noscript>Paper64 needs JavaScript to run.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
